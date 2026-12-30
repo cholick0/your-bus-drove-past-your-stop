@@ -9,3 +9,5 @@ why it drove right past your stop while you waved.
 
 Run it with `python3 main.py` and it writes the excuse to `/output/entry.txt`.
 No dependencies, standard library only.
+
+The excuse is a single sentence: one full stop, from the bus, no rider-side narration.
